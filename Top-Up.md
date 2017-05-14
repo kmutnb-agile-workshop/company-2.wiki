@@ -1,5 +1,3 @@
-Welcome to the company-2 wiki!
-
 User 
 Top up
 1.	เปิดแอพพลิเคชั่น E-Wallet Kmutnb หน้าจอแสดง ชื่อผู้ใช้งาน เบอร์โทรศัพท์ และยอดเงินคงเหลือ 
